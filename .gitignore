@@ -1,0 +1,9 @@
+# Data and trained models are not versioned
+data/*.parquet
+models/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
